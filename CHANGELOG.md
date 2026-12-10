@@ -1,4 +1,4 @@
-## Unreleased
+## 1.2.0
 
 - Android: migrate the plugin Gradle scripts to Kotlin DSL and remove the unused Kotlin Gradle plugin.
 - iOS: add Swift Package Manager support while retaining CocoaPods integration.
