@@ -1,7 +1,7 @@
 # flutter_audio_output
 
 [![pub package](https://img.shields.io/pub/v/flutter_audio_output.svg)](https://pub.dev/packages/flutter_audio_output)
-[![Flutter](https://img.shields.io/badge/Flutter-3.0%2B-blue.svg)](https://flutter.dev/)
+[![Flutter](https://img.shields.io/badge/Flutter-3.44%2B-blue.svg)](https://flutter.dev/)
 [![Android](https://img.shields.io/badge/Android-21%2B-green.svg)](https://developer.android.com/)
 [![iOS](https://img.shields.io/badge/iOS-12.0%2B-blue.svg)](https://developer.apple.com/ios/)
 
@@ -20,7 +20,7 @@ A Flutter plugin for managing audio output routing, providing seamless control o
 
 - **Android**: API 21+ (Android 5.0+)
 - **iOS**: 13.0+
-- **Flutter**: 3.3.0+
+- **Flutter**: 3.44.0+
 - **Dart**: 3.0.0+
 
 ## Installation
@@ -29,7 +29,7 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  flutter_audio_output: ^1.1.0
+  flutter_audio_output: ^1.2.0
 ```
 
 ## Usage

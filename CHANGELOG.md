@@ -1,3 +1,8 @@
+## 1.2.0
+
+- Android: migrate the plugin Gradle scripts to Kotlin DSL and remove the unused Kotlin Gradle plugin.
+- iOS: add Swift Package Manager support while retaining CocoaPods integration. The plugin now requires Flutter 3.44 or later for SwiftPM compatibility.
+
 ## 1.1.0
 
 ### Android

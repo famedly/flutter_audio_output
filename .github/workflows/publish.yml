@@ -16,7 +16,7 @@ on:
         default: true
 
 env:
-  FLUTTER_VERSION: '3.44.5'
+  FLUTTER_VERSION: '3.50.2'
 
 jobs:
   # Pre-publish validation

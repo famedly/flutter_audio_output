@@ -9,7 +9,7 @@ A Flutter plugin that allows you to manage audio output routing, including switc
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'itsmurphy' => 'email@example.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'flutter_audio_output/Sources/flutter_audio_output/**/*.swift'
   s.dependency 'Flutter'
   s.platform = :ios, '13.0'
 

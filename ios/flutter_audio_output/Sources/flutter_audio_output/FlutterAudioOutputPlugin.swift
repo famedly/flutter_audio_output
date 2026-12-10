@@ -2,12 +2,13 @@ import Flutter
 import UIKit
 import AVFoundation
 
-public class SwiftFlutterAudioOutputPlugin: NSObject, FlutterPlugin {
+@objc(FlutterAudioOutputPlugin)
+public class FlutterAudioOutputPlugin: NSObject, FlutterPlugin {
   var channel: FlutterMethodChannel?
   
   public static func register(with registrar: FlutterPluginRegistrar) {
     let channel = FlutterMethodChannel(name: "flutter_audio_output", binaryMessenger: registrar.messenger())
-    let instance = SwiftFlutterAudioOutputPlugin()
+    let instance = FlutterAudioOutputPlugin()
     registrar.addMethodCallDelegate(instance, channel: channel)
     instance.channel = channel
   }
