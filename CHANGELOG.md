@@ -1,6 +1,6 @@
 ## Unreleased
 
-- Android: remove the unused Kotlin Gradle plugin so Java sources build with AGP 9 built-in Kotlin enabled.
+- Android: migrate the plugin Gradle scripts to Kotlin DSL and remove the unused Kotlin Gradle plugin.
 - iOS: add Swift Package Manager support while retaining CocoaPods integration.
 
 ## 1.1.0
